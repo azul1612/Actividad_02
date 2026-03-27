@@ -9,7 +9,9 @@ EXTENSIONES = {
     "Imagenes": [".jpg", ".jpeg", ".png", ".gif"],
     "Documentos": [".pdf", ".docx", ".txt", ".xlsx"],
     "Videos": [".mp4", ".mkv", ".mov"],
-    "Comprimidos": [".zip", ".rar"]
+    "Comprimidos": [".zip", ".rar"],
+    "Audio": [".mp3",".wap",".aac"]
+    
 }
 
 def organizar():
